@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.dportabella/moventa-mcp",
+  "title": "Moventa",
+  "description": "Remote MCP server for Moventa (moventa.sicena.com): collaborate on a user's custom photo-to-video project with scoped permissions and credit caps.",
+  "repository": {
+    "url": "https://github.com/dportabella/moventa-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://moventa.sicena.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Scoped per-project Bearer token created by the project owner (format: Bearer mvta_...).",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
